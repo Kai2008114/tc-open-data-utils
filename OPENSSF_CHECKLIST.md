@@ -16,11 +16,11 @@ This is a self-assessment; no badge has been awarded. Answers that link to `main
 | `python -m public_deid_guard src tests` | 0 findings |
 | `python -m build` | sdist and wheel built |
 
-Not verified: Python 3.9 and Linux (covered by the CI matrix), and the CI workflow itself, which has not run on GitHub yet.
+CI on GitHub (pull request #1, Ubuntu 24.04): Python 3.9 and 3.13 tests and the lint job passed.
 
 ## Manual steps
 
-1. Review, push the branch, open a pull request, check that CI is green, merge.
+1. Review and merge pull request #1.
 2. Enable private vulnerability reporting: repository Settings, Advanced Security.
 3. Tag the initial release: `git tag -a v0.1.0 a25cff0 -m v0.1.0`, then push the tag.
 4. Sign in to https://www.bestpractices.dev/ with GitHub, add `https://github.com/Kai2008114/tc-open-data-utils`, fill in the answers below.
