@@ -62,7 +62,9 @@ def test_scan_company_suffix(name):
 
 
 def test_no_false_positives():
-    clean = "limited data; value 30173; share 0.576613; ratio 1.00000123; 2026-12-16; total 1234567; BUT NOT " + "LIMITED TO"
+    clean = ("limited data; value 30173; share 0.576613; ratio 1.00000123; 2026-12-16; total 1234567; "
+             "BUT NOT "
+             + "LIMITED TO")
     assert kinds(clean) == []
 
 

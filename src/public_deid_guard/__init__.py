@@ -106,7 +106,7 @@ def scan_text(text: str, *, strict_ban: bool = False, source: str = "") -> List[
     for no, line in enumerate(text.splitlines(), 1):
         line = unicodedata.normalize("NFKC", line)
 
-        def add(kind, m):
+        def add(kind, m, no=no):
             found.append(Finding(kind, no, m.group().strip(), source))
 
         for m in _EMAIL.finditer(line):

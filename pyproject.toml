@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,12 +8,17 @@ version = "0.1.0"
 description = "Generic cleaning rules for public data: Taiwan area names, South Australia postcode-to-LGA weights, and de-identification checks."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "TaiwanCapex" }]
 dependencies = []
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+dev = ["pytest>=7", "pytest-cov", "ruff", "bandit", "pip-audit"]
+
+[project.urls]
+Repository = "https://github.com/Kai2008114/tc-open-data-utils"
+Issues = "https://github.com/Kai2008114/tc-open-data-utils/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -24,3 +29,15 @@ au_lga_postcode = ["data/*.csv"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]                  # pytest uses assert
+"src/tw_area_norm/_areas.py" = ["E501"]  # data table

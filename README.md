@@ -72,6 +72,14 @@ The scanner is a safety net, not proof of anonymity:
 - Only text file types are scanned; check spreadsheets, PDFs and databases separately.
 - Small-cell masking does not do complementary suppression. Check that totals cannot reveal a masked cell.
 
+## Feedback and contributing
+
+- Source and downloads: https://github.com/Kai2008114/tc-open-data-utils
+- Bugs and enhancement requests: [GitHub issues](https://github.com/Kai2008114/tc-open-data-utils/issues)
+- How to contribute: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security reports (not in public issues): [SECURITY.md](SECURITY.md)
+- Changes per release: [CHANGELOG.md](CHANGELOG.md)
+
 ## Licence and citation
 
 Code: MIT (`LICENSE`). Data tables: CC BY 4.0, with upstream terms preserved (`DATA-LICENSE.md`).
