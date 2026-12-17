@@ -3,7 +3,7 @@
 Draft answers for the form at https://www.bestpractices.dev/ (criteria list: https://www.bestpractices.dev/en/criteria/0).
 This is a self-assessment; no badge has been awarded. Answers that link to `main` are true only once these files are merged there.
 
-**67 criteria:** 50 Met, 13 N/A, 3 for the maintainer to confirm, 1 Unmet (SUGGESTED, does not block Passing).
+**67 criteria:** 51 Met, 13 N/A, 3 for the maintainer to confirm, 0 Unmet.
 
 ## Local results (2026-12-17, Windows, Python 3.14.4)
 
@@ -20,12 +20,10 @@ CI on GitHub (pull request #1, Ubuntu 24.04): Python 3.9 and 3.13 tests and the 
 
 ## Manual steps
 
-1. Review and merge pull request #1.
-2. Enable private vulnerability reporting: repository Settings, Advanced Security.
-3. Tag the initial release: `git tag -a v0.1.0 a25cff0 -m v0.1.0`, then push the tag.
-4. Sign in to https://www.bestpractices.dev/ with GitHub, add `https://github.com/Kai2008114/tc-open-data-utils`, fill in the answers below.
-5. Answer the CONFIRM items yourself.
-6. After the badge is awarded, add it to README.md.
+1. Enable private vulnerability reporting: repository Settings, Advanced Security.
+2. Sign in to https://www.bestpractices.dev/ with GitHub, add `https://github.com/Kai2008114/tc-open-data-utils`, fill in the answers below.
+3. Answer the CONFIRM items yourself.
+4. After the badge is awarded, add it to README.md.
 
 ## Basics
 
@@ -55,7 +53,7 @@ CI on GitHub (pull request #1, Ubuntu 24.04): Python 3.9 and 3.13 tests and the 
 | `repo_distributed` | SUGGESTED | Met | git. |
 | `version_unique` | MUST | Met | 0.1.0 in pyproject.toml. |
 | `version_semver` | SUGGESTED | Met | Semantic Versioning, stated in CHANGELOG.md. |
-| `version_tags` | SUGGESTED | Unmet | No git tag yet. Tag v0.1.0 on the initial release commit, then answer Met. |
+| `version_tags` | SUGGESTED | Met | git tag v0.1.0 marks the initial release. |
 | `release_notes` | MUST | Met | https://github.com/Kai2008114/tc-open-data-utils/blob/main/CHANGELOG.md |
 | `release_notes_vulns` | MUST | N/A | No publicly known vulnerabilities with a CVE or similar have existed. |
 
